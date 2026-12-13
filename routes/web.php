@@ -1,6 +1,8 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ContohController;
+use App\Http\Controllers\ProductController;
 
 Route::get('/', function () {
     return 'Ini halaman utama';
@@ -17,3 +19,6 @@ Route::get('/cart', function() {
 Route::get('checkout', function() {
     return 'Ini halaman checkout';
 });
+
+Route::get('/contoh', [ContohController::class, 'index']);
+Route::resource('products-resource', ProductController::class);
