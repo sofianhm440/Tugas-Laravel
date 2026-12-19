@@ -14,4 +14,11 @@ class ContohController extends Controller
         $closing="Sekian Terimakasih Untuk Para Tamu Undangan";
         return view ('contoh', compact('products', 'title', 'footer', 'closing'));
     }
+
+    public function coba()
+    {
+        $title = 'Coba controller Blade';
+        $ifLogin = true;
+        return view('coba', compact('title', 'ifLogin'));
+    }
 }

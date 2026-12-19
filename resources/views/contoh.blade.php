@@ -4,10 +4,10 @@
 @section('content')
 @section('footer', 'Jadi ini adalah beberapa produk yang kami tampilkan pada halaman Blade')
 @section('closing', $closing)
-<ol>
-    @foreach ($products as $value )
-    <li>{{ $value }}</li>
-    @endforeach
-</ol>
+    <ol>
+        @foreach ($products as $value)
+            <li>{{ $value }}</li>
+        @endforeach
+    </ol>
 
 @endsection
