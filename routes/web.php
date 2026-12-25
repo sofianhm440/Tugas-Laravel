@@ -8,9 +8,11 @@ use App\Http\Controllers\ProductController;
 Route::get('/', [HomeController::class, 'index']);
 Route::get('/cart', [HomeController::class, 'cart']);
 
-Route::get('/products', function() {
-    return 'Ini halaman produk';
-});
+// Route::get('/products', function() {
+//     return 'Ini halaman produk';
+// });
+
+Route::get('/products', [ProductController::class, 'index'])->name('products.index');
 
 Route::get('checkout', function() {
     return 'Ini halaman checkout';
